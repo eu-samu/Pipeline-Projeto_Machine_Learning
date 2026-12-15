@@ -2,7 +2,7 @@
 
 Pipeline em Python (versão **v7**) que calcula o momento de dipolo elétrico de cadeias de proteína a partir da estrutura tridimensional e treina modelos de aprendizado de máquina para prevê-lo usando **apenas a sequência de aminoácidos**.
 
-Este repositório acompanha o mini-artigo *"Predição do momento de dipolo elétrico de proteínas a partir de propriedades derivadas da sequência por aprendizado de máquina"*, trabalho da disciplina Fundamentos de Aprendizado de Máquina (Programa de Pós-Graduação em Engenharia de Sistemas Biológicos, UFRJ, 2026).
+Este repositório corresponde ao trabalho final da disciplina Fundamentos de Aprendizado de Máquina (Programa de Pós-Graduação em Engenharia de Sistemas Biológicos, UFRJ, 2026).
 
 **A ideia central:** o rótulo (o dipolo) é calculado a partir da estrutura 3D; as entradas do modelo vêm só da sequência. Nenhuma coordenada ou carga atômica entra nos descritores — se entrasse, o modelo estaria vendo a resposta.
 
@@ -37,7 +37,7 @@ Os scripts se chamam entre si pelos nomes acima, então **mantenha todos na mesm
 Na página do repositório, clique no botão verde **Code** e depois em **Download ZIP**; descompacte numa pasta do seu computador. Quem usa Git pode clonar:
 
 ```bash
-git clone https://github.com//eu-samu/Pipeline_Dipole-Momente_ML.git
+git clone https://github.com/eu-samu/Pipeline-Projeto_Machine_Learning.git
 ```
 
 Os scripts são arquivos de texto (`.py`) e podem ser abertos em qualquer editor. Cada um começa com uma explicação do que faz, do que precisa e do que gera. O **`Guia_da_Pipeline.pdf`** explica tudo em detalhe e é a melhor porta de entrada.
