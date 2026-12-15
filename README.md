@@ -37,7 +37,7 @@ Os scripts se chamam entre si pelos nomes acima, então **mantenha todos na mesm
 Na página do repositório, clique no botão verde **Code** e depois em **Download ZIP**; descompacte numa pasta do seu computador. Quem usa Git pode clonar:
 
 ```bash
-git clone https://github.com/SEU_USUARIO/SEU_REPOSITORIO.git
+git clone https://github.com//eu-samu/Pipeline_Dipole-Momente_ML.git
 ```
 
 Os scripts são arquivos de texto (`.py`) e podem ser abertos em qualquer editor. Cada um começa com uma explicação do que faz, do que precisa e do que gera. O **`Guia_da_Pipeline.pdf`** explica tudo em detalhe e é a melhor porta de entrada.
