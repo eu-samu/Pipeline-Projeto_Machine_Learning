@@ -1,0 +1,21 @@
+# Estruturas e arquivos grandes (não versionar)
+*.pdb
+*.pqr
+pqr/
+logs_pdb2pqr/
+mmseqs_saida/
+mmseqs_tmp/
+tmp/
+cadeias.fasta
+
+# Arquivos de ambiente: guardam caminhos locais
+ambiente_projeto.json
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
+Thumbs.db
