@@ -1,6 +1,14 @@
-# Estruturas e arquivos grandes (não versionar)
+# ---------------------------------------------------------------
+# .gitignore da pipeline de predicao do momento de dipolo (v7)
+# Impede que arquivos grandes, locais ou gerados sejam enviados.
+# ---------------------------------------------------------------
+
+# Estruturas de proteina e arquivos grandes
+# (as estruturas sao distribuidas a parte; ver README.md)
 *.pdb
 *.pqr
+pdbs_para_avaliar/
+pdbs_para_avaliar.zip
 pqr/
 logs_pdb2pqr/
 mmseqs_saida/
@@ -8,14 +16,40 @@ mmseqs_tmp/
 tmp/
 cadeias.fasta
 
-# Arquivos de ambiente: guardam caminhos locais
+# Arquivos que guardam caminhos do seu computador
 ambiente_projeto.json
+versoes_ambiente.txt
+
+# ---------------------------------------------------------------
+# Arquivos gerados pela pipeline.
+# Apague as linhas desta secao se quiser publicar os resultados.
+# ---------------------------------------------------------------
+dipolos.csv
+features.csv
+grupos.csv
+dataset.csv
+grupos_features.json
+config_projeto.json
+tabela_proteinas.csv
+tabela_proteinas.txt
+resumo_selecao.txt
+falhas_*.txt
+excluidas_dataset.txt
+resultados/
+figuras/
+logs/
 
 # Python
 __pycache__/
 *.pyc
+*.pyo
 .ipynb_checkpoints/
+.venv/
+venv/
+env/
 
-# Sistema
+# Editores e sistema
+.vscode/
+.idea/
 .DS_Store
 Thumbs.db

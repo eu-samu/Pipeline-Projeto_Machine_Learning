@@ -1,4 +1,4 @@
-# Versões usadas no trabalho (Python 3.13.2)
+# Pacotes Python da pipeline (versões usadas no trabalho, Python 3.13.2)
 numpy==2.4.3
 pandas==3.0.3
 scipy==1.17.1
@@ -7,5 +7,7 @@ biopython==1.87
 matplotlib==3.10.9
 pdb2pqr==3.7.1
 propka==3.5.1
-# MMseqs2 (15-6f452) não é um pacote pip:
-#   conda install -c bioconda mmseqs2   ou   apt install mmseqs2
+
+# MMseqs2 (versão 15-6f452) nao e um pacote pip. Instale a parte:
+#   conda install -c bioconda mmseqs2
+#   ou: sudo apt install mmseqs2
