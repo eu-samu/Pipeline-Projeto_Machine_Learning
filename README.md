@@ -176,4 +176,4 @@ O **código** deste repositório pode ser usado e adaptado livremente, com cita�
 
 ### Ferramentas de terceiros usadas
 
-PDB2PQR (Jurrus et al., 2018), PROPKA (Olsson et al., 2011), MMseqs2 (Steinegger & Söding, 2017), Biopython (Cock et al., 2009), scikit-learn (Pedregosa et al., 2011), NumPy, pandas, SciPy e Matplotlib. O código foi desenvolvido com apoio do assistente de inteligência artificial Claude (Anthropic), conforme declarado no mini-artigo.
+PDB2PQR (Jurrus et al., 2018), PROPKA (Olsson et al., 2011), MMseqs2 (Steinegger & Söding, 2017), Biopython (Cock et al., 2009), scikit-learn (Pedregosa et al., 2011), NumPy, pandas, SciPy e Matplotlib.
